@@ -21,3 +21,23 @@ Welcome to RecipeRiot, a beautifully crafted Flutter app that transforms the way
 Whether you're a home chef, a nutrition-conscious eater, or just someone who loves trying new dishes, RecipeRiot has got you covered!
 
 🔥 Cook smarter, eat healthier, and explore flavors like never before with RecipeRiot! 🍲✨
+
+
+***
+
+
+![](https://github.com/adityaKumar0909/Recipe_Riot/blob/master/screenshots/Screenshot_20250130_224801.png)
+
+![](https://github.com/adityaKumar0909/Recipe_Riot/blob/master/screenshots/Screenshot_20250130_224848.png)
+
+![](https://github.com/adityaKumar0909/Recipe_Riot/blob/master/screenshots/Screenshot_20250130_225133.png)
+
+![](https://github.com/adityaKumar0909/Recipe_Riot/blob/master/screenshots/Screenshot_20250130_225202.png)
+
+
+![](https://github.com/adityaKumar0909/Recipe_Riot/blob/master/screenshots/Screenshot_20250130_225213.png)
+
+
+![](https://github.com/adityaKumar0909/Recipe_Riot/blob/master/screenshots/Screenshot_20250130_225226.png)
+
+
